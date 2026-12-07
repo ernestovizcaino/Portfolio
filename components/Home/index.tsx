@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Contact } from "@/components/Contact";
 import { Experience } from "@/components/Experience";
 import { Intro } from "@/components/Intro";
@@ -42,6 +43,12 @@ export async function Home({ locale = "en" }: { locale?: Locale }) {
           label={dictionary.ui.research}
           newTab={dictionary.pressRecognition.newTab}
         >
+          <Link
+            href="/astrophysics"
+            className="mt-6 inline-flex min-h-10 items-center rounded-sm text-sm text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+          >
+            {dictionary.ui.allAstrophysics} →
+          </Link>
           <PressRecognition copy={dictionary.pressRecognition} />
         </Research>
       </div>

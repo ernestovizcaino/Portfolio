@@ -29,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       },
     },
     { url: `${siteConfig.url}/writing` },
+    { url: `${siteConfig.url}/astrophysics`, changeFrequency: "monthly", priority: 0.8 },
     ...posts.map((post): MetadataRoute.Sitemap[number] => ({
       url: `${siteConfig.url}/article/${post.id}`,
       lastModified: post.updatedAt,
