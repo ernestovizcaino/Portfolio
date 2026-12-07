@@ -83,14 +83,14 @@ export default function AstrophysicsPage() {
                     </figure>
                     <figure>
                       <Image
-                        src="/astrophysics/presenting-poster.jpg"
-                        alt="Ernesto explaining the poster to a visitor at LSST@LATAM 2026"
-                        width={1049}
-                        height={1400}
+                        src="/astrophysics/flash-talk.jpg"
+                        alt="Ernesto giving his flash talk at LSST@LATAM 2026, IFT-UNESP auditorium"
+                        width={1600}
+                        height={1200}
                         sizes="(min-width: 640px) 300px, 100vw"
                         className="h-auto w-full rounded-md border border-border"
                       />
-                      <figcaption className="meta mt-2">Presenting it in São Paulo.</figcaption>
+                      <figcaption className="meta mt-2">Flash talk at IFT-UNESP, São Paulo.</figcaption>
                     </figure>
                   </div>
                 ) : null}
